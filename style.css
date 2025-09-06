@@ -1,0 +1,182 @@
+/* ===================== */
+/* Загальні стилі */
+/* ===================== */
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: linear-gradient(135deg, #0D0D2B, #0D0D2B);
+  color: #fff;
+}
+
+/* ===================== */
+/* Навігація */
+/* ===================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.menu li a,
+.auth a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.auth a {
+  margin-left: 20px;
+}
+
+/* Кнопка Register */
+.register-btn {
+  display: inline-block;
+  padding: 10px 25px;
+  border: 2px solid #3671E9;
+  border-radius: 25px;
+  background: #3671E9;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: transparent;
+  color: #3671E9;
+}
+
+/* ===================== */
+/* Hero section */
+/* ===================== */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 60px;
+  flex-wrap: wrap;
+  gap: 450px;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+/* Блок зі знижкою */
+.discount {
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid #1B1B3A;
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  box-shadow: inset 2px #1B1B3A;
+  background-color: #1B1B3A;
+  gap: 15px;
+}
+
+.discount .save {
+  background: #fff;
+  color: #0D0D2B;
+  font-weight: 700;
+  padding: 10px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+}
+
+/* Заголовок та текст */
+.hero-text h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #ccc;
+  font-weight: 400;
+}
+
+/* ===================== */
+/* Кнопка Try for FREE з колом для стрілки */
+/* ===================== */
+.try-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border: 2px solid #3671E9;
+  border-radius: 50px;
+  background: #3671E9;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+  gap: 30px;
+}
+
+.arrow-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: #fff;
+  color: #3671E9;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.try-btn:hover {
+  background: #fff;
+  color: #3671E9;
+}
+
+.try-btn:hover .arrow-circle {
+  background: #3671E9;
+  color: #fff;
+}
+
+/* ===================== */
+/* Зображення Hero */
+/* ===================== */
+.hero-img img {
+  width: 604px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===================== */
+/* Адаптивність */
+/* ===================== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-img img {
+    width: 80%;
+  }
+}
+
